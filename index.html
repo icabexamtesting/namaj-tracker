@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c352d"><title>Waqt | Namaj Tracker</title>
+<link rel="stylesheet" href="style.css"><script src="config.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo" aria-hidden="true">☾</span><div><strong>waqt<span>.</span></strong><small>DAILY NAMAZ TRACKER</small></div></div><div class="top-right"><span class="location">Dhaka · Bangladesh</span><button id="logout" class="outline" hidden>Sign out</button></div></header>
+<main>
+<section id="login" class="login-layout"><div class="intro"><div class="eyebrow">A DAILY COMMITMENT</div><h1>Make time<br>for what <em>matters.</em></h1><p>Track your five daily prayers, one waqt at a time. Attendance is available only within the scheduled prayer window.</p><div class="verse">Five prayers <span>·</span> One daily journey</div></div><form id="loginForm" class="panel login-panel"><div class="eyebrow">MEMBER ACCESS</div><h2>Welcome back.</h2><p class="muted">Sign in with your assigned account.</p><label for="username">Username</label><input id="username" autocomplete="username" placeholder="e.g. Himel" required maxlength="40"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required maxlength="72"><button type="submit" class="primary">Sign in <span>→</span></button><p class="fine">Your sign-in time and self-reported attendance are visible to the administrator. Use only with your consent.</p></form></section>
+<section id="dashboard" hidden><div class="heading"><div><div id="role" class="eyebrow"></div><h1 id="welcome"></h1><p id="subheading" class="muted"></p></div><div class="clock"><small>DHAKA TIME · SERVER SYNCED</small><strong id="clock">--:--:--</strong><span id="clockDate"></span></div></div><div class="toolbar"><label for="day">Prayer date</label><input type="date" id="day"><button id="today" class="outline">Current prayer day</button><button id="refresh" class="outline">Refresh ↻</button></div><div id="content"></div><p class="fine footnote">Calculated Dhaka timetable · Karachi 18°/18° · Hanafi Asr · Isha ends at next Fajr. Times are estimates; verify with your local mosque. Attendance is a self-report, not proof of prayer.</p></section>
+<div id="message" role="status" aria-live="polite" hidden></div>
+</main><footer><span>WAQT / NAMAZ TRACKER</span><span>PRIVATE GROUP · DHAKA</span></footer>
+</body></html>
